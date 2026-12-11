@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Botinero Espiga | tienda.sdn</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div id="header"></div>
+
+    <!-- PRODUCTO -->
+    <main class="detalle-sdn">
+
+        <!-- MIGAS DE PAN -->
+        <div class="detalle-migas">
+            <a href="index.html">INICIO</a>
+            <span>/</span>
+            <a href="botineros.html">BOTINEROS</a>
+            <span>/</span>
+            <span>BOTINERO ESPIGA</span>
+        </div>
+
+        <section class="detalle-producto">
+
+            <!-- GALERÍA -->
+            <div class="detalle-galeria">
+
+                <div class="detalle-foto-principal">
+                    <img
+                        id="imagen-principal"
+                        src="imagenes/productos/bespigaf.png"
+                        alt="Botinero Espiga vista frontal"
+                    >
+                </div>
+
+                <div class="detalle-miniaturas">
+
+                    <button
+                        type="button"
+                        class="miniatura activa"
+                        data-imagen="imagenes/productos/bespigaf.png"
+                        data-alt="Botinero Espiga vista frontal"
+                    >
+                        <img
+                            src="imagenes/productos/bespigaf.png"
+                            alt="Vista frontal del Botinero Espiga"
+                        >
+                    </button>
+
+                    <button
+                        type="button"
+                        class="miniatura"
+                        data-imagen="imagenes/productos/bespigaa.png"
+                        data-alt="Botinero Espiga vista trasera"
+                    >
+                        <img
+                            src="imagenes/productos/bespigaa.png"
+                            alt="Vista trasera del Botinero Espiga"
+                        >
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- INFORMACIÓN -->
+            <div class="detalle-informacion">
+
+                <p class="detalle-categoria">
+                    BOTINEROS
+                </p>
+
+                <h1>BOTINERO ESPIGA</h1>
+
+                <p class="detalle-subtitulo">
+                    Negro
+                </p>
+
+                <div class="detalle-separador"></div>
+
+                <!-- PRECIO -->
+                <div class="detalle-precio">
+
+                    <span class="precio-anterior">
+                        $32.500
+                    </span>
+
+                    <span class="precio-actual">
+                        $26.000
+                    </span>
+
+                    <span class="precio-descuento">
+                        20% OFF
+                    </span>
+
+                </div>
+
+                <!-- DESCRIPCIÓN -->
+                <p class="detalle-descripcion">
+                    Un botinero práctico y funcional, ideal para llevar
+                    tus esenciales de manera organizada. Su diseño negro
+                    incorpora un bolsillo frontal con textura geométrica
+                    que le aporta un detalle distintivo y moderno.
+                </p>
+
+                <!-- DETALLES -->
+                <div class="detalle-caracteristicas">
+
+                    <h2>DETALLES DEL PRODUCTO</h2>
+
+                    <ul>
+
+                        <li>
+                            <span>Color</span>
+                            <span>Negro</span>
+                        </li>
+
+                        <li>
+                            <span>Diseño</span>
+                            <span>Textura geométrica</span>
+                        </li>
+
+                        <li>
+                            <span>Formato</span>
+                            <span>Botinero</span>
+                        </li>
+
+                        <li>
+                            <span>Compartimentos</span>
+                            <span>Bolsillo frontal</span>
+                        </li>
+
+                        <li>
+                            <span>Acceso</span>
+                            <span>Cierre</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <!-- AGREGAR AL CARRITO -->
+                <button
+                    type="button"
+                    class="detalle-boton"
+                    id="agregar-carrito"
+                    data-id="botinero-bespiga"
+                    data-nombre="Botinero Espiga"
+                    data-precio="18000"
+                    data-imagen="imagenes/productos/bespigaf.png"
+                >
+
+                    AGREGAR A LA BOLSA
+                    <i class="bi bi-bag"></i>
+
+                </button>
+
+                <p class="detalle-nota">
+                    Envíos a CABA. Consultá por otras zonas.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <div id="footer"></div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+    <script>
+
+        const miniaturas = document.querySelectorAll(".miniatura");
+        const imagenPrincipal = document.querySelector("#imagen-principal");
+
+        miniaturas.forEach((miniatura) => {
+
+            miniatura.addEventListener("click", () => {
+
+                imagenPrincipal.src = miniatura.dataset.imagen;
+                imagenPrincipal.alt = miniatura.dataset.alt;
+
+                miniaturas.forEach((item) => {
+                    item.classList.remove("activa");
+                });
+
+                miniatura.classList.add("activa");
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,539 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Neceseres de hombre | tienda.sdn</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <main class="catalogo-sdn">
+
+        <section class="catalogo-encabezado">
+            <p>TIENDA.SDN / HOMBRE</p>
+            <h1>NECESERES</h1>
+            <span>Diseñados para acompañarte todos los días.</span>
+        </section>
+
+        <section class="catalogo-contenido">
+
+            <div class="catalogo-filtros">
+                <p>COLECCIÓN HOMBRE <span>— 09 PRODUCTOS</span></p>
+            </div>
+
+            <div class="catalogo-grid">
+
+                <!-- NECESER GAJOS -->
+                <article class="producto-card">
+
+                    <a href="producto.html" class="producto-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/gajosf.png"
+                                alt="Neceser Gajos vista frontal">
+
+                            <img
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/gajosa.png"
+                                alt="Neceser Gajos vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER GAJOS</h2>
+                                <p>Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+                        <a
+                            href="producto.html?color=negro"
+                            class="color-opcion color-negro"
+                            aria-label="Ver Neceser Gajos negro">
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER LISO -->
+                <article class="producto-card">
+
+                    <a href="producto-liso.html" class="producto-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/lisof.png"
+                                alt="Neceser Liso vista frontal">
+
+                            <img
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/lisoa.png"
+                                alt="Neceser Liso vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER LISO</h2>
+                                <p>Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+                        <a
+                            href="producto-liso.html?color=negro"
+                            class="color-opcion color-negro"
+                            aria-label="Ver Neceser Liso negro">
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER POKER -->
+                <article class="producto-card">
+
+                    <a
+                        href="producto-poker.html?color=negro"
+                        class="producto-enlace poker-enlace"
+                        id="poker-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                id="poker-imagen"
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/pokernf.png"
+                                alt="Neceser Poker negro vista frontal">
+
+                            <img
+                                id="poker-imagen-dorso"
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/pokerna.png"
+                                alt="Neceser Poker negro vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER POKER</h2>
+                                <p id="poker-color-nombre">Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+
+                        <button
+                            type="button"
+                            class="color-opcion color-negro poker-color activo"
+                            data-color="negro"
+                            aria-label="Ver Poker negro"
+                            aria-pressed="true">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="color-opcion color-blanco poker-color"
+                            data-color="blanco"
+                            aria-label="Ver Poker blanco"
+                            aria-pressed="false">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER DAMERO -->
+                <article class="producto-card">
+
+                    <a
+                        href="productodamero.html?color=negro"
+                        class="producto-enlace"
+                        id="damero-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                id="damero-imagen"
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/dameronf.png"
+                                alt="Neceser Damero negro">
+
+                            <img
+                                id="damero-imagen-dorso"
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/damerona.png"
+                                alt="Neceser Damero negro vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER DAMERO</h2>
+                                <p id="damero-color-nombre">Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+
+                        <button
+                            type="button"
+                            class="color-opcion color-negro damero-color activo"
+                            data-color="negro"
+                            aria-label="Ver Damero negro">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="color-opcion color-blanco damero-color"
+                            data-color="blanco"
+                            aria-label="Ver Damero blanco">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER SILVER -->
+                <article class="producto-card">
+
+                    <a href="producto-silver.html" class="producto-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/silverf.png"
+                                alt="Neceser Silver vista frontal">
+
+                            <img
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/silvera.png"
+                                alt="Neceser Silver vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER SILVER</h2>
+                                <p>Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+                        <a
+                            href="producto-silver.html?color=negro"
+                            class="color-opcion color-negro"
+                            aria-label="Ver Neceser Silver negro">
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER ESPIGA -->
+                <article class="producto-card">
+
+                    <a href="producto-espiga.html" class="producto-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/espigaf.png"
+                                alt="Neceser Espiga vista frontal">
+
+                            <img
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/espigaa.png"
+                                alt="Neceser Espiga vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER ESPIGA</h2>
+                                <p>Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+                        <a
+                            href="producto-espiga.html"
+                            class="color-opcion color-negro"
+                            aria-label="Ver Neceser Espiga negro">
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER ROMBO -->
+                <article class="producto-card">
+
+                    <a href="producto-rombo.html" class="producto-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/rombof.png"
+                                alt="Neceser Rombo vista frontal">
+
+                            <img
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/romboa.png"
+                                alt="Neceser Rombo vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER ROMBO</h2>
+                                <p>Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+                        <a
+                            href="producto-rombo.html"
+                            class="color-opcion color-negro"
+                            aria-label="Ver Neceser Rombo negro">
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER ONLY -->
+                <article class="producto-card">
+
+                    <a href="producto-only.html" class="producto-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/onlyf.png"
+                                alt="Neceser Only vista frontal">
+
+                            <img
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/onlya.png"
+                                alt="Neceser Only vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER ONLY</h2>
+                                <p>Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+                        <a
+                            href="producto-only.html"
+                            class="color-opcion color-negro"
+                            aria-label="Ver Neceser Only negro">
+                        </a>
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER CHESS -->
+                <article class="producto-card">
+
+                    <a href="producto-chess.html" class="producto-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/chessf.png"
+                                alt="Neceser Chess vista frontal">
+
+                            <img
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/chessa.png"
+                                alt="Neceser Chess vista trasera">
+
+                            <span class="producto-descuento">35% OFF</span>
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER CHESS</h2>
+                                <p>Negro</p>
+                            </div>
+
+                            <div class="producto-precios">
+                                <span class="producto-precio-anterior">$35.000</span>
+                                <span class="producto-precio-nuevo">$22.500</span>
+                            </div>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores">
+                        <a
+                            href="producto-chess.html"
+                            class="color-opcion color-negro"
+                            aria-label="Ver Neceser Chess negro">
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

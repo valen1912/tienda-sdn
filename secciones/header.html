@@ -1,0 +1,178 @@
+
+<header class="header-sdn">
+
+    <div class="header-contenido">
+
+        <!-- MENÚ HAMBURGUESA -->
+        <button class="hamburguesa-sdn"
+                type="button"
+                aria-label="Abrir menú"
+                aria-expanded="false"
+                aria-controls="menu-principal">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- LOGO CENTRADO -->
+        <a href="index.html" class="logo-sdn">
+            <img src="imagenes/logo.png" alt="SDN">
+        </a>
+
+        <!-- NAVEGACIÓN -->
+        <nav class="menu-sdn" id="menu-principal">
+
+            <div class="dropdown-sdn">
+                <a href="catalogo.html" class="menu-link">
+                    NECESERES <i class="bi bi-chevron-down"></i>
+                </a>
+
+                <div class="submenu-sdn">
+                    <a href="catalogo.html">HOMBRE</a>
+                    <a href="catalogo-mujer.html">MUJER</a>
+                </div>
+            </div>
+
+            <a href="morrales.html" class="menu-link">
+                MORRALES
+            </a>
+
+            <a href="botineros.html" class="menu-link">
+                BOTINEROS
+            </a>
+
+            <a href="contacto.html" class="menu-link">
+                CONTACTO
+            </a>
+
+        </nav>
+
+        <!-- CARRITO INDEPENDIENTE DEL MENÚ -->
+        <a href="#"
+           class="carrito-sdn"
+           id="abrir-carrito"
+           aria-label="Abrir carrito">
+
+            <i class="bi bi-bag"></i>
+
+            <span class="contador-carrito" id="contador-carrito">
+                0
+            </span>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- CARRITO LATERAL -->
+<div class="carrito-overlay" id="carrito-overlay"></div>
+
+<aside class="carrito-panel" id="carrito-panel">
+
+    <!-- VISTA CARRITO -->
+    <section id="vista-carrito">
+
+        <div class="carrito-cabecera">
+            <div>
+                <h2>MI BOLSA</h2>
+                <p id="carrito-cantidad">0 PRODUCTOS</p>
+            </div>
+
+            <button type="button" id="cerrar-carrito" aria-label="Cerrar carrito">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <!-- CARRITO VACÍO -->
+        <div class="carrito-vacio" id="carrito-vacio">
+            <i class="bi bi-bag"></i>
+            <p>NO HAY PRODUCTOS EN TU BOLSA</p>
+            <span>Descubrí nuestros productos</span>
+            <a href="catalogo.html">SEGUIR COMPRANDO</a>
+        </div>
+
+        <!-- PRODUCTOS -->
+        <div class="carrito-productos" id="carrito-productos"></div>
+
+        <!-- PIE -->
+        <div class="carrito-pie" id="carrito-pie">
+
+            <div class="carrito-subtotal">
+                <span>SUBTOTAL</span>
+                <strong id="carrito-total">$0</strong>
+            </div>
+
+            <button type="button" id="finalizar-pedido">
+                FINALIZAR PEDIDO
+                <i class="bi bi-arrow-right"></i>
+            </button>
+
+            <p>Los costos de envío se calculan al finalizar el pedido.</p>
+
+        </div>
+
+    </section>
+
+    <!-- VISTA CHECKOUT -->
+    <section id="vista-checkout" style="display: none;">
+
+        <div class="carrito-cabecera">
+            <div>
+                <h2>FINALIZAR PEDIDO</h2>
+                <p id="checkout-cantidad">0 PRODUCTOS</p>
+            </div>
+
+            <button type="button" id="cerrar-checkout" aria-label="Cerrar carrito">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+
+        <div class="checkout-intro">
+            <h3>Un último paso.</h3>
+            <p>Completá tus datos para preparar tu pedido.</p>
+        </div>
+
+        <form id="formulario-checkout">
+
+            <div class="checkout-campo">
+                <label for="nombre-cliente">NOMBRE Y APELLIDO</label>
+                <input type="text" id="nombre-cliente" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="checkout-campo">
+                <label for="telefono-cliente">TELÉFONO</label>
+                <input type="tel" id="telefono-cliente" placeholder="Tu teléfono" required>
+            </div>
+
+            <div class="checkout-campo">
+                <label for="direccion-cliente">DIRECCIÓN DE ENTREGA</label>
+                <input type="text" id="direccion-cliente" placeholder="Calle, número, localidad" required>
+            </div>
+
+            <div class="checkout-resumen">
+                <span>SUBTOTAL</span>
+                <strong id="checkout-total">$0</strong>
+            </div>
+
+            <button type="submit" class="checkout-confirmar">
+                ENVIAR PEDIDO POR WHATSAPP
+                <i class="bi bi-whatsapp"></i>
+            </button>
+
+            <p class="checkout-nota">
+                Al confirmar, se abrirá WhatsApp con los detalles de tu pedido.
+            </p>
+
+        </form>
+
+        <button type="button" id="volver-carrito"
+                style="margin-top: 25px; border: none; background: transparent; cursor: pointer;">
+            <i class="bi bi-arrow-left"></i>
+            VOLVER A MI BOLSA
+        </button>
+
+    </section>
+
+</aside>

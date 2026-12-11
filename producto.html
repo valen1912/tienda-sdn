@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Neceser Gajos | tienda.sdn</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <main class="detalle-sdn">
+
+        <div class="detalle-migas">
+            <a href="catalogo.html">HOMBRE</a>
+            <span>/</span>
+            <span>NECESER GAJOS</span>
+        </div>
+
+        <section class="detalle-producto">
+
+            <div class="detalle-galeria">
+
+                <div class="detalle-foto-principal">
+                    <img id="imagen-principal"
+                         src="imagenes/productos/gajosf.png"
+                         alt="Neceser Gajos vista frontal">
+                </div>
+
+                <div class="detalle-miniaturas">
+
+                    <button class="miniatura activa"
+                            type="button"
+                            data-imagen="imagenes/productos/gajosf.png"
+                            data-alt="Neceser Gajos vista frontal">
+                        <img src="imagenes/productos/gajosf.png"
+                             alt="Vista frontal">
+                    </button>
+
+                    <button class="miniatura"
+                            type="button"
+                            data-imagen="imagenes/productos/gajosa.png"
+                            data-alt="Neceser Gajos vista trasera">
+                        <img src="imagenes/productos/gajosa.png"
+                             alt="Vista trasera">
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="detalle-informacion">
+
+                <p class="detalle-categoria"></p>
+
+                <h1>NECESER GAJOS</h1>
+
+                <p class="detalle-subtitulo">
+                    Negro
+                </p>
+
+                <div class="detalle-separador"></div>
+
+                <div class="detalle-precio">
+                    <span class="precio-anterior">$35.000</span>
+                    <span class="precio-actual">$22.500</span>
+                    <span class="precio-descuento">35% OFF</span>
+                </div>
+
+                <p class="detalle-descripcion">
+                    Un neceser de diseño geométrico con un exterior
+                    acolchado que le aporta personalidad y carácter.
+                    Su formato incorpora cierre superior, bolsillo
+                    frontal con cierre y asa lateral.
+                </p>
+
+                <div class="detalle-caracteristicas">
+
+                    <h2>DETALLES DEL PRODUCTO</h2>
+
+                    <ul>
+                        <li>
+                            <span>Color</span>
+                            <span>Negro</span>
+                        </li>
+                        <li>
+                            <span>Material</span>
+                            <span>Ecocuero</span>
+                        </li>
+                        <li>
+                            <span>Compartimentos</span>
+                            <span>Bolsillo frontal con cierre</span>
+                        </li>
+                        <li>
+                            <span>Acceso</span>
+                            <span>Cierre superior</span>
+                        </li>
+                        <li>
+                            <span>Complemento</span>
+                            <span>Asa lateral</span>
+                        </li>
+                    </ul>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="detalle-boton"
+                    id="agregar-carrito"
+                    data-id="neceser-gajos"
+                    data-nombre="Neceser Gajos"
+                    data-precio="22500"
+                    data-imagen="imagenes/productos/gajosf.png">
+
+                    AGREGAR A LA BOLSA
+                    <i class="bi bi-bag"></i>
+
+                </button>
+
+                <p class="detalle-nota">
+                    Envíos a CABA. Consultá por otras zonas.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+
+    <script>
+        const miniaturas = document.querySelectorAll(".miniatura");
+        const imagenPrincipal = document.querySelector("#imagen-principal");
+
+        miniaturas.forEach((miniatura) => {
+            miniatura.addEventListener("click", () => {
+
+                imagenPrincipal.src = miniatura.dataset.imagen;
+                imagenPrincipal.alt = miniatura.dataset.alt;
+
+                miniaturas.forEach((item) => {
+                    item.classList.remove("activa");
+                });
+
+                miniatura.classList.add("activa");
+            });
+        });
+    </script>
+
+</body>
+</html>

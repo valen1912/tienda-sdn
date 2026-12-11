@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Neceseres de mujer | tienda.sdn</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* COLORES NECESER TERCIOPELO */
+
+        .terciopelo-swatch-beige {
+            background: #d8c5a5;
+        }
+
+        .terciopelo-swatch-negro {
+            background: #171717;
+        }
+
+        .terciopelo-swatch-rosa {
+            background: #e8bfc1;
+        }
+
+        .terciopelo-swatch-plateado {
+            background: linear-gradient(135deg, #f2f2f2, #aeb3b9, #e5e5e5);
+            border: 1px solid #999;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <main class="catalogo-sdn">
+
+        <section class="catalogo-encabezado">
+            <p>TIENDA.SDN / MUJER</p>
+            <h1>NECESERES</h1>
+            <span>Diseñados para acompañarte todos los días.</span>
+        </section>
+
+        <section class="catalogo-contenido">
+
+            <div class="catalogo-filtros">
+                <p>COLECCIÓN MUJER</p>
+            </div>
+
+            <div class="catalogo-grid">
+
+                <!-- KEEP IT COOL -->
+
+                <article class="producto-card">
+
+                    <a
+                        href="producto-keepitcool.html?color=negro"
+                        class="producto-enlace"
+                        id="keepitcool-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                id="keepitcool-imagen-frente"
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/nkicf.png"
+                                alt="Keep It Cool negro vista frontal">
+
+                            <img
+                                id="keepitcool-imagen-dorso"
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/nkica.png"
+                                alt="Keep It Cool negro vista trasera">
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>KEEP IT COOL</h2>
+                                <p id="keepitcool-nombre-color">Negro</p>
+                            </div>
+
+                            <span class="producto-precio">$20.000</span>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores keepitcool-opciones">
+
+                        <button
+                            type="button"
+                            class="color-opcion keepitcool-swatch keepitcool-negro activo"
+                            data-color="negro"
+                            aria-label="Keep It Cool negro"
+                            aria-pressed="true">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="color-opcion keepitcool-swatch keepitcool-marron"
+                            data-color="marron"
+                            aria-label="Keep It Cool marrón"
+                            aria-pressed="false">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="color-opcion keepitcool-swatch keepitcool-beige"
+                            data-color="beige"
+                            aria-label="Keep It Cool beige"
+                            aria-pressed="false">
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NECESER TERCIOPELO -->
+
+                <article class="producto-card">
+
+                    <a
+                        href="producto-terciopelo.html?color=beige"
+                        class="producto-enlace"
+                        id="terciopelo-enlace">
+
+                        <div class="producto-foto">
+
+                            <img
+                                id="terciopelo-imagen-frente"
+                                class="producto-imagen-frente"
+                                src="imagenes/productos/bterciopelof.png"
+                                alt="Neceser Terciopelo beige vista frontal">
+
+                            <img
+                                id="terciopelo-imagen-dorso"
+                                class="producto-imagen-dorso"
+                                src="imagenes/productos/bterciopeloa.png"
+                                alt="Neceser Terciopelo beige vista trasera">
+
+                            <span class="producto-ver">
+                                VER DETALLE
+                                <i class="bi bi-arrow-up-right"></i>
+                            </span>
+
+                        </div>
+
+                        <div class="producto-info">
+                            <div>
+                                <h2>NECESER TERCIOPELO</h2>
+                                <p id="terciopelo-nombre-color">Beige</p>
+                            </div>
+
+                            <span class="producto-precio">$16.000</span>
+                        </div>
+
+                    </a>
+
+                    <div class="producto-colores terciopelo-opciones">
+
+                        <button
+                            type="button"
+                            class="color-opcion terciopelo-swatch-beige activo"
+                            data-color="beige"
+                            aria-label="Terciopelo beige"
+                            aria-pressed="true">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="color-opcion terciopelo-swatch-negro"
+                            data-color="negro"
+                            aria-label="Terciopelo negro"
+                            aria-pressed="false">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="color-opcion terciopelo-swatch-rosa"
+                            data-color="rosa"
+                            aria-label="Terciopelo rosa"
+                            aria-pressed="false">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="color-opcion terciopelo-swatch-plateado"
+                            data-color="plateado"
+                            aria-label="Terciopelo plateado"
+                            aria-pressed="false">
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            /* =================================
+               KEEP IT COOL
+            ================================= */
+
+            const variantesKeepItCool = {
+
+                negro: {
+                    nombre: "Negro",
+                    frente: "imagenes/productos/nkicf.png",
+                    dorso: "imagenes/productos/nkica.png"
+                },
+
+                marron: {
+                    nombre: "Marrón",
+                    frente: "imagenes/productos/mkicf.png",
+                    dorso: "imagenes/productos/mkica.png"
+                },
+
+                beige: {
+                    nombre: "Beige",
+                    frente: "imagenes/productos/bkicf.png",
+                    dorso: "imagenes/productos/bkica.png"
+                }
+
+            };
+
+            const enlaceKeep = document.getElementById("keepitcool-enlace");
+            const frenteKeep = document.getElementById("keepitcool-imagen-frente");
+            const dorsoKeep = document.getElementById("keepitcool-imagen-dorso");
+            const nombreKeep = document.getElementById("keepitcool-nombre-color");
+            const botonesKeep = document.querySelectorAll(".keepitcool-swatch");
+
+
+            function seleccionarKeepItCool(color) {
+
+                const variante = variantesKeepItCool[color];
+
+                if (!variante) return;
+
+                frenteKeep.src = variante.frente;
+                frenteKeep.alt = `Keep It Cool ${variante.nombre} vista frontal`;
+
+                dorsoKeep.src = variante.dorso;
+                dorsoKeep.alt = `Keep It Cool ${variante.nombre} vista trasera`;
+
+                nombreKeep.textContent = variante.nombre;
+
+                enlaceKeep.href = `producto-keepitcool.html?color=${color}`;
+
+                botonesKeep.forEach(function (boton) {
+
+                    const seleccionado = boton.dataset.color === color;
+
+                    boton.classList.toggle("activo", seleccionado);
+                    boton.setAttribute("aria-pressed", String(seleccionado));
+
+                });
+
+            }
+
+
+            botonesKeep.forEach(function (boton) {
+
+                boton.addEventListener("click", function (event) {
+
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    seleccionarKeepItCool(boton.dataset.color);
+
+                });
+
+            });
+
+            seleccionarKeepItCool("negro");
+
+
+            /* =================================
+               NECESER TERCIOPELO
+            ================================= */
+
+            const variantesTerciopelo = {
+
+                beige: {
+                    nombre: "Beige",
+                    frente: "imagenes/productos/bterciopelof.png",
+                    dorso: "imagenes/productos/bterciopeloa.png"
+                },
+
+                negro: {
+                    nombre: "Negro",
+                    frente: "imagenes/productos/nterciopelof.png",
+                    dorso: "imagenes/productos/nterciopeloa.png"
+                },
+
+                rosa: {
+                    nombre: "Rosa",
+                    frente: "imagenes/productos/rterciopelof.png",
+                    dorso: "imagenes/productos/rterciopeloa.png"
+                },
+
+                plateado: {
+                    nombre: "Plateado",
+                    frente: "imagenes/productos/pterciopelof.png",
+                    dorso: "imagenes/productos/pterciopeloa.png"
+                }
+
+            };
+
+            const enlaceTerciopelo = document.getElementById("terciopelo-enlace");
+            const frenteTerciopelo = document.getElementById("terciopelo-imagen-frente");
+            const dorsoTerciopelo = document.getElementById("terciopelo-imagen-dorso");
+            const nombreTerciopelo = document.getElementById("terciopelo-nombre-color");
+            const botonesTerciopelo = document.querySelectorAll(
+                ".terciopelo-opciones .color-opcion"
+            );
+
+
+            function seleccionarTerciopelo(color) {
+
+                const variante = variantesTerciopelo[color];
+
+                if (!variante) return;
+
+                frenteTerciopelo.src = variante.frente;
+                frenteTerciopelo.alt =
+                    `Neceser Terciopelo ${variante.nombre} vista frontal`;
+
+                dorsoTerciopelo.src = variante.dorso;
+                dorsoTerciopelo.alt =
+                    `Neceser Terciopelo ${variante.nombre} vista trasera`;
+
+                nombreTerciopelo.textContent = variante.nombre;
+
+                enlaceTerciopelo.href =
+                    `producto-terciopelo.html?color=${color}`;
+
+                botonesTerciopelo.forEach(function (boton) {
+
+                    const seleccionado = boton.dataset.color === color;
+
+                    boton.classList.toggle("activo", seleccionado);
+                    boton.setAttribute("aria-pressed", String(seleccionado));
+
+                });
+
+            }
+
+
+            botonesTerciopelo.forEach(function (boton) {
+
+                boton.addEventListener("click", function (event) {
+
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    seleccionarTerciopelo(boton.dataset.color);
+
+                });
+
+            });
+
+            seleccionarTerciopelo("beige");
+
+        });
+
+    </script>
+
+</body>
+</html>

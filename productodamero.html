@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Neceser Damero | tienda.sdn</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <main class="detalle-sdn">
+
+        <nav class="detalle-migas">
+            <a href="index.html">INICIO</a>
+            <span>/</span>
+            <a href="catalogo.html">HOMBRE</a>
+            <span>/</span>
+            <span>NECESER DAMERO</span>
+        </nav>
+
+        <section class="detalle-producto">
+
+            <!-- FOTOGRAFÍAS -->
+
+            <div class="detalle-galeria">
+
+                <div class="detalle-foto-principal">
+                    <img
+                        id="damero-imagen-principal"
+                        src="imagenes/productos/dameronf.png"
+                        alt="Neceser Damero negro">
+                </div>
+
+                <div class="detalle-miniaturas">
+
+                    <button type="button" class="miniatura activa"
+                        data-imagen="imagenes/productos/dameronf.png">
+                        <img src="imagenes/productos/dameronf.png"
+                            alt="Neceser Damero negro frente">
+                    </button>
+
+                    <button type="button" class="miniatura"
+                        data-imagen="imagenes/productos/damerona.png">
+                        <img src="imagenes/productos/damerona.png"
+                            alt="Neceser Damero negro dorso">
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- INFORMACIÓN -->
+
+            <div class="detalle-informacion">
+
+                <p class="detalle-categoria">COLECCIÓN HOMBRE</p>
+
+                <h1>NECESER DAMERO</h1>
+
+                <p class="detalle-subtitulo" id="damero-subtitulo">
+                    Negro
+                </p>
+
+                <!-- PRECIO -->
+
+                <div class="detalle-precio">
+                    <span class="precio-anterior">$35.000</span>
+                    <span class="precio-actual">$22.500</span>
+                    <span class="precio-descuento">35% OFF</span>
+                </div>
+
+                <div class="detalle-separador"></div>
+
+                <!-- SELECTOR DE COLOR -->
+
+                <div class="poker-selector">
+
+                    <p>COLOR: <span id="damero-color-texto">NEGRO</span></p>
+
+                    <div class="poker-colores">
+
+                        <button
+                            type="button"
+                            class="poker-color activo"
+                            data-color="negro"
+                            aria-label="Seleccionar color negro">
+                            <span class="muestra-negra"></span>
+                        </button>
+
+                        <button
+                            type="button"
+                            class="poker-color"
+                            data-color="blanco"
+                            aria-label="Seleccionar color blanco">
+                            <span class="muestra-blanca"></span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="detalle-separador"></div>
+
+                <p class="detalle-descripcion">
+                    Neceser de diseño damero, con cierre superior,
+                    bolsillo frontal con cierre y asa lateral.
+                    Una opción práctica para organizar tus esenciales.
+                </p>
+
+                <div class="detalle-caracteristicas">
+
+                    <h2>DETALLES DEL PRODUCTO</h2>
+
+                    <ul>
+                        <li>
+                            <span>Color</span>
+                            <span id="damero-color-detalle">Negro</span>
+                        </li>
+
+                        <li>
+                            <span>Material</span>
+                            <span>Ecocuero</span>
+                        </li>
+
+                        <li>
+                            <span>Diseño</span>
+                            <span>Damero</span>
+                        </li>
+
+                        <li>
+                            <span>Compartimentos</span>
+                            <span>Bolsillo frontal con cierre</span>
+                        </li>
+
+                        <li>
+                            <span>Acceso</span>
+                            <span>Cierre superior</span>
+                        </li>
+
+                        <li>
+                            <span>Complemento</span>
+                            <span>Asa lateral</span>
+                        </li>
+                    </ul>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="detalle-boton"
+                    id="agregar-carrito"
+                    data-id="neceser-damero-negro"
+                    data-nombre="Neceser Damero - Negro"
+                    data-precio="22500"
+                    data-imagen="imagenes/productos/dameronf.png">
+
+                    AGREGAR AL CARRITO
+                    <i class="bi bi-bag"></i>
+
+                </button>
+
+                <p class="detalle-nota">
+                    Envíos a CABA. Consultá por otras zonas.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+
+    <script>
+        /* =================================
+           VARIANTES DEL NECESER DAMERO
+        ================================= */
+
+        const variantesDamero = {
+
+            negro: {
+                nombre: "Negro",
+                frente: "imagenes/productos/dameronf.png",
+                dorso: "imagenes/productos/damerona.png"
+            },
+
+            blanco: {
+                nombre: "Blanco",
+                frente: "imagenes/productos/damerobf.png",
+                dorso: "imagenes/productos/dameroba.png"
+            }
+
+        };
+
+
+        function cambiarColorDamero(color) {
+
+            const variante = variantesDamero[color];
+
+            if (!variante) return;
+
+            document.querySelector("#damero-subtitulo").textContent =
+                variante.nombre;
+
+            document.querySelector("#damero-color-texto").textContent =
+                variante.nombre.toUpperCase();
+
+            document.querySelector("#damero-color-detalle").textContent =
+                variante.nombre;
+
+            const imagenPrincipal = document.querySelector(
+                "#damero-imagen-principal"
+            );
+
+            imagenPrincipal.src = variante.frente;
+            imagenPrincipal.alt = `Neceser Damero ${variante.nombre}`;
+
+            const miniaturas = document.querySelector(".detalle-miniaturas");
+
+            miniaturas.innerHTML = `
+                <button type="button" class="miniatura activa"
+                    data-imagen="${variante.frente}">
+                    <img src="${variante.frente}"
+                        alt="Neceser Damero ${variante.nombre} frente">
+                </button>
+
+                <button type="button" class="miniatura"
+                    data-imagen="${variante.dorso}">
+                    <img src="${variante.dorso}"
+                        alt="Neceser Damero ${variante.nombre} dorso">
+                </button>
+            `;
+
+            const botonCarrito = document.querySelector("#agregar-carrito");
+
+            botonCarrito.dataset.id = `neceser-damero-${color}`;
+            botonCarrito.dataset.nombre = `Neceser Damero - ${variante.nombre}`;
+            botonCarrito.dataset.imagen = variante.frente;
+
+            document.querySelectorAll(".poker-color").forEach(boton => {
+                boton.classList.toggle(
+                    "activo",
+                    boton.dataset.color === color
+                );
+            });
+
+        }
+
+
+        /* CAMBIAR COLOR */
+
+        document.querySelectorAll(".poker-color").forEach(boton => {
+
+            boton.addEventListener("click", function() {
+                cambiarColorDamero(this.dataset.color);
+            });
+
+        });
+
+
+        /* CAMBIAR MINIATURA */
+
+        document.addEventListener("click", function(event) {
+
+            const miniatura = event.target.closest(".miniatura");
+
+            if (!miniatura) return;
+
+            const imagen = document.querySelector(
+                "#damero-imagen-principal"
+            );
+
+            imagen.src = miniatura.dataset.imagen;
+
+            document.querySelectorAll(".miniatura").forEach(item => {
+                item.classList.toggle("activa", item === miniatura);
+            });
+
+        });
+
+
+        /* LEER COLOR DE LA URL */
+
+        const parametrosDamero = new URLSearchParams(
+            window.location.search
+        );
+
+        const colorInicialDamero =
+            parametrosDamero.get("color") === "blanco"
+                ? "blanco"
+                : "negro";
+
+        cambiarColorDamero(colorInicialDamero);
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,425 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Neceser Terciopelo | SDN</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        /* AJUSTES EXCLUSIVOS DE NECESER TERCIOPELO */
+
+        .terciopelo-detalle {
+            color: #fff;
+        }
+
+        .terciopelo-detalle .detalle-informacion {
+            padding-top: 25px;
+        }
+
+        .terciopelo-detalle .detalle-titulo {
+            font-size: clamp(30px, 3vw, 44px);
+            line-height: 1.15;
+            margin: 0 0 8px;
+        }
+
+        .terciopelo-detalle .detalle-color-nombre {
+            color: #aaa;
+            margin-bottom: 25px;
+        }
+
+        .terciopelo-detalle .detalle-precio {
+            font-size: 27px;
+            font-weight: 700;
+            margin: 25px 0;
+        }
+
+        .terciopelo-detalle .detalle-descripcion {
+            line-height: 1.8;
+            margin-bottom: 32px;
+        }
+
+        .terciopelo-selector {
+            margin: 30px 0 38px;
+        }
+
+        .terciopelo-selector h2 {
+            font-size: 30px;
+            margin: 0 0 17px;
+            line-height: 1.2;
+        }
+
+        .terciopelo-colores {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 12px;
+        }
+
+        .terciopelo-color {
+            width: 27px;
+            height: 27px;
+            min-width: 27px;
+            border-radius: 50%;
+            border: 1px solid #aaa;
+            cursor: pointer;
+            padding: 0;
+            transition: outline .2s ease, transform .2s ease;
+        }
+
+        .terciopelo-color:hover {
+            transform: scale(1.08);
+        }
+
+        .terciopelo-color.activo {
+            outline: 1px solid #fff;
+            outline-offset: 4px;
+        }
+
+        .terciopelo-color.color-beige {
+            background: #d8c5a5;
+        }
+
+        .terciopelo-color.color-negro {
+            background: #171717;
+        }
+
+        .terciopelo-color.color-rosa {
+            background: #e8bfc1;
+        }
+
+        .terciopelo-color.color-plateado {
+            background: linear-gradient(135deg, #f2f2f2, #aeb3b9, #e5e5e5);
+            border-color: #aaa;
+        }
+
+        .terciopelo-detalle .detalle-subtitulo {
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin: 0 0 18px;
+        }
+
+        .terciopelo-detalle .detalle-caracteristicas {
+            margin: 0 0 32px;
+        }
+
+        .terciopelo-detalle .detalle-caracteristicas > div {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 15px 0;
+            border-bottom: 1px solid #383838;
+        }
+
+        .terciopelo-detalle .detalle-caracteristicas span:first-child {
+            color: #999;
+        }
+
+        .terciopelo-detalle .detalle-caracteristicas span:last-child {
+            text-align: right;
+        }
+
+        .terciopelo-detalle .detalle-boton {
+            width: 100%;
+        }
+
+        @media (max-width: 767px) {
+            .terciopelo-detalle .detalle-informacion {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <main class="detalle-sdn terciopelo-detalle">
+
+        <div class="detalle-migas">
+            <a href="index.html">Inicio</a>
+            <span>/</span>
+            <a href="catalogo-mujer.html">Mujer</a>
+            <span>/</span>
+            <span>Neceser Terciopelo</span>
+        </div>
+
+        <section class="detalle-producto">
+
+            <!-- GALERÍA -->
+
+            <div class="detalle-galeria">
+
+                <div class="detalle-foto-principal">
+                    <img
+                        id="terciopelo-imagen-principal"
+                        src="imagenes/productos/bterciopelof.png"
+                        alt="Neceser Terciopelo beige">
+                </div>
+
+                <div class="detalle-miniaturas">
+
+                    <img
+                        class="miniatura terciopelo-miniatura activa"
+                        src="imagenes/productos/bterciopelof.png"
+                        data-imagen="imagenes/productos/bterciopelof.png"
+                        alt="Vista frontal">
+
+                    <img
+                        class="miniatura terciopelo-miniatura"
+                        src="imagenes/productos/bterciopeloa.png"
+                        data-imagen="imagenes/productos/bterciopeloa.png"
+                        alt="Vista trasera">
+
+                </div>
+
+            </div>
+
+            <!-- INFORMACIÓN -->
+
+            <div class="detalle-informacion">
+
+                <h1 class="detalle-titulo">NECESER TERCIOPELO</h1>
+
+                <p class="detalle-color-nombre" id="terciopelo-color-nombre">
+                    Beige
+                </p>
+
+                <div class="detalle-separador"></div>
+
+                <p class="detalle-precio">$16.000</p>
+
+                <p class="detalle-descripcion">
+                    El Neceser Terciopelo combina practicidad y estilo
+                    en un diseño de textura suave y aterciopelada.
+                    Su formato funcional permite organizar y llevar
+                    tus esenciales todos los días.
+                </p>
+
+                <!-- SELECTOR DE COLOR -->
+
+                <div class="terciopelo-selector">
+
+                    <h2>COLOR</h2>
+
+                    <div class="terciopelo-colores">
+
+                        <button
+                            type="button"
+                            class="terciopelo-color color-beige activo"
+                            data-color="beige"
+                            aria-label="Beige"
+                            title="Beige">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="terciopelo-color color-negro"
+                            data-color="negro"
+                            aria-label="Negro"
+                            title="Negro">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="terciopelo-color color-rosa"
+                            data-color="rosa"
+                            aria-label="Rosa"
+                            title="Rosa">
+                        </button>
+
+                        <button
+                            type="button"
+                            class="terciopelo-color color-plateado"
+                            data-color="plateado"
+                            aria-label="Plateado"
+                            title="Plateado">
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <h2 class="detalle-subtitulo">DETALLES DEL PRODUCTO</h2>
+
+                <div class="detalle-caracteristicas">
+
+                    <div>
+                        <span>Modelo</span>
+                        <span>Neceser Terciopelo</span>
+                    </div>
+
+                    <div>
+                        <span>Material</span>
+                        <span>Terciopelo</span>
+                    </div>
+
+                    <div>
+                        <span>Color</span>
+                        <span id="terciopelo-color-detalle">Beige</span>
+                    </div>
+
+                    <div>
+                        <span>Compartimentos</span>
+                        <span>Bolsillo frontal</span>
+                    </div>
+
+                    <div>
+                        <span>Acceso</span>
+                        <span>Cierre superior</span>
+                    </div>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="detalle-boton"
+                    id="agregar-carrito"
+                    data-id="terciopelo-beige"
+                    data-nombre="Neceser Terciopelo - Beige"
+                    data-precio="16000"
+                    data-imagen="imagenes/productos/bterciopelof.png">
+
+                    AGREGAR A LA BOLSA
+                    <i class="bi bi-bag"></i>
+
+                </button>
+
+                <p class="detalle-nota">
+                    Envíos a CABA. Consultá por otras zonas.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const imagenPrincipal = document.getElementById("terciopelo-imagen-principal");
+            const miniaturas = document.querySelectorAll(".terciopelo-miniatura");
+            const botonesColor = document.querySelectorAll(".terciopelo-color");
+            const nombreColor = document.getElementById("terciopelo-color-nombre");
+            const detalleColor = document.getElementById("terciopelo-color-detalle");
+            const botonCarrito = document.getElementById("agregar-carrito");
+
+            const imagenes = {
+
+                beige: {
+                    nombre: "Beige",
+                    frente: "imagenes/productos/bterciopelof.png",
+                    dorso: "imagenes/productos/bterciopeloa.png",
+                    id: "terciopelo-beige"
+                },
+
+                negro: {
+                    nombre: "Negro",
+                    frente: "imagenes/productos/nterciopelof.png",
+                    dorso: "imagenes/productos/nterciopeloa.png",
+                    id: "terciopelo-negro"
+                },
+
+                rosa: {
+                    nombre: "Rosa",
+                    frente: "imagenes/productos/rterciopelof.png",
+                    dorso: "imagenes/productos/rterciopeloa.png",
+                    id: "terciopelo-rosa"
+                },
+
+                plateado: {
+                    nombre: "Plateado",
+                    frente: "imagenes/productos/pterciopelof.png",
+                    dorso: "imagenes/productos/pterciopeloa.png",
+                    id: "terciopelo-plateado"
+                }
+
+            };
+
+            function cambiarImagen(ruta, miniaturaSeleccionada) {
+
+                imagenPrincipal.src = ruta;
+
+                miniaturas.forEach(function (miniatura) {
+                    miniatura.classList.remove("activa");
+                });
+
+                if (miniaturaSeleccionada) {
+                    miniaturaSeleccionada.classList.add("activa");
+                }
+            }
+
+            function seleccionarColor(color) {
+
+                const producto = imagenes[color];
+
+                if (!producto) return;
+
+                nombreColor.textContent = producto.nombre;
+                detalleColor.textContent = producto.nombre;
+
+                miniaturas[0].src = producto.frente;
+                miniaturas[0].dataset.imagen = producto.frente;
+
+                miniaturas[1].src = producto.dorso;
+                miniaturas[1].dataset.imagen = producto.dorso;
+
+                cambiarImagen(producto.frente, miniaturas[0]);
+
+                botonesColor.forEach(function (boton) {
+
+                    const seleccionado = boton.dataset.color === color;
+
+                    boton.classList.toggle("activo", seleccionado);
+                    boton.setAttribute("aria-pressed", String(seleccionado));
+
+                });
+
+                botonCarrito.dataset.id = producto.id;
+                botonCarrito.dataset.nombre = "Neceser Terciopelo - " + producto.nombre;
+                botonCarrito.dataset.precio = "16000";
+                botonCarrito.dataset.imagen = producto.frente;
+            }
+
+            botonesColor.forEach(function (boton) {
+
+                boton.addEventListener("click", function () {
+                    seleccionarColor(boton.dataset.color);
+                });
+
+            });
+
+            miniaturas.forEach(function (miniatura) {
+
+                miniatura.addEventListener("click", function () {
+                    cambiarImagen(miniatura.dataset.imagen, miniatura);
+                });
+
+            });
+
+            const parametros = new URLSearchParams(window.location.search);
+            const colorInicial = parametros.get("color");
+
+            seleccionarColor(
+                imagenes[colorInicial] ? colorInicial : "beige"
+            );
+
+        });
+    </script>
+
+</body>
+</html>
