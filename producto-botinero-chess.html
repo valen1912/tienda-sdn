@@ -1,36 +1,87 @@
-<!-- BOTINERO CHESS -->
 
-<article class="producto-card">
+<!DOCTYPE html>
+<html lang="es">
 
-    <a href="producto-botinero-chess.html" class="producto-enlace">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <div class="producto-foto">
+    <title>Botinero Chess | tienda.sdn</title>
 
-            <img
-                class="producto-imagen-frente"
-                src="imagenes/productos/bchessf.png"
-                alt="Botinero Chess vista frontal">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-            <img
-                class="producto-imagen-dorso"
-                src="imagenes/productos/bchessa.png"
-                alt="Botinero Chess vista trasera">
+    <link rel="stylesheet" href="style.css">
+</head>
 
-            <span class="producto-ver">
-                VER DETALLE
-                <i class="bi bi-arrow-up-right"></i>
-            </span>
+<body>
 
+    <div id="header"></div>
+
+    <main class="detalle-sdn">
+
+        <div class="detalle-migas">
+            <a href="index.html">INICIO</a>
+            <span>/</span>
+            <a href="botineros.html">BOTINEROS</a>
+            <span>/</span>
+            <span>BOTINERO CHESS</span>
         </div>
 
-        <div class="producto-info">
+        <section class="detalle-producto">
 
-            <div>
-                <h2>BOTINERO CHESS</h2>
-                <p>Negro</p>
+            <div class="detalle-galeria">
+
+                <div class="detalle-foto-principal">
+                    <img
+                        id="imagen-principal"
+                        src="imagenes/productos/bchessf.png"
+                        alt="Botinero Chess vista frontal"
+                    >
+                </div>
+
+                <div class="detalle-miniaturas">
+
+                    <button
+                        type="button"
+                        class="miniatura activa"
+                        data-imagen="imagenes/productos/bchessf.png"
+                        data-alt="Botinero Chess vista frontal"
+                    >
+                        <img
+                            src="imagenes/productos/bchessf.png"
+                            alt="Vista frontal del Botinero Chess"
+                        >
+                    </button>
+
+                    <button
+                        type="button"
+                        class="miniatura"
+                        data-imagen="imagenes/productos/bchessa.png"
+                        data-alt="Botinero Chess vista trasera"
+                    >
+                        <img
+                            src="imagenes/productos/bchessa.png"
+                            alt="Vista trasera del Botinero Chess"
+                        >
+                    </button>
+
+                </div>
+
             </div>
 
-                    <div class="detalle-precio">
+            <div class="detalle-informacion">
+
+                <p class="detalle-categoria">BOTINEROS</p>
+
+                <h1>BOTINERO CHESS</h1>
+
+                <p class="detalle-subtitulo">Negro</p>
+
+                <div class="detalle-separador"></div>
+
+                <div class="detalle-precio">
 
                     <span class="precio-anterior">
                         $32.500
@@ -46,18 +97,97 @@
 
                 </div>
 
-        </div>
+                <p class="detalle-descripcion">
+                    Un botinero práctico y funcional, ideal para llevar
+                    tus esenciales de manera organizada. Su diseño Chess
+                    aporta una identidad visual distintiva y moderna.
+                </p>
 
-    </a>
+                <div class="detalle-caracteristicas">
 
-    <div class="producto-colores">
+                    <h2>DETALLES DEL PRODUCTO</h2>
 
-        <a
-            href="producto-botinero-chess.html"
-            class="color-opcion color-negro"
-            aria-label="Ver Botinero Chess negro">
-        </a>
+                    <ul>
 
-    </div>
+                        <li>
+                            <span>Color</span>
+                            <span>Negro</span>
+                        </li>
 
-</article>
+                        <li>
+                            <span>Diseño</span>
+                            <span>Chess</span>
+                        </li>
+
+                        <li>
+                            <span>Formato</span>
+                            <span>Botinero</span>
+                        </li>
+
+                        <li>
+                            <span>Compartimentos</span>
+                            <span>Consultar</span>
+                        </li>
+
+                        <li>
+                            <span>Acceso</span>
+                            <span>Cierre</span>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <button
+                    type="button"
+                    class="detalle-boton"
+                    id="agregar-carrito"
+                    data-id="botinero-chess"
+                    data-nombre="Botinero Chess"
+                    data-precio="26000"
+                    data-imagen="imagenes/productos/bchessf.png"
+                >
+                    AGREGAR A LA BOLSA
+                    <i class="bi bi-bag"></i>
+                </button>
+
+                <p class="detalle-nota">
+                    Envíos a CABA. Consultá por otras zonas.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footer"></div>
+
+    <script src="script.js"></script>
+
+    <script>
+
+        const miniaturas = document.querySelectorAll(".miniatura");
+        const imagenPrincipal = document.querySelector("#imagen-principal");
+
+        miniaturas.forEach((miniatura) => {
+
+            miniatura.addEventListener("click", () => {
+
+                imagenPrincipal.src = miniatura.dataset.imagen;
+                imagenPrincipal.alt = miniatura.dataset.alt;
+
+                miniaturas.forEach((item) => {
+                    item.classList.remove("activa");
+                });
+
+                miniatura.classList.add("activa");
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

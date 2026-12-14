@@ -4820,3 +4820,32 @@ background 0.35s ease,
         gap: 10px;
     }
 }
+
+/* FLECHAS DE COLECCIONES */
+
+.sdn-categoria-flecha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+    color: #111111;
+    background: #ffffff;
+    font-size: 19px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.sdn-categoria:hover .sdn-categoria-flecha {
+    transform: translate(3px, -3px);
+}
+
+@media (max-width: 768px) {
+    .sdn-categoria-flecha {
+        width: 36px;
+        height: 36px;
+        font-size: 16px;
+    }
+}
+
